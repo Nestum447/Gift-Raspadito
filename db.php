@@ -13,11 +13,11 @@ try {
     $total = $pdo->query("SELECT COUNT(*) FROM premios")->fetchColumn();
     if ($total == 0) {
         $ejemplos = [
-            'Vale por tu comida favorita',
-            'Tú eliges la película hoy',
+            'Vale por una pizza',
+            'Vale por pupusas',
             'Un café o postre sorpresa',
-            'Un masaje de 15 minutos',
-            'Pase libre para evitar un mandado'
+            'Una Gallina',
+            'Una Hamburguesa'
         ];
         $stmt = $pdo->prepare("INSERT INTO premios (texto) VALUES (?)");
         foreach ($ejemplos as $item) {
